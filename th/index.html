@@ -4288,7 +4288,7 @@ body {
     <div class="actions">
 
       <a class="cta cta-primary"
-         href="https://beds24.com/booking2.php?propid=332906"
+         href="/th/book"
          target="_blank"
          rel="noopener">
         จองตอนนี้
@@ -5499,7 +5499,7 @@ body {
 (() => {
   "use strict";
 
-  const BOOKING_URL = "https://beds24.com/booking2.php?propid=332906";
+  const BOOKING_URL = "/th/book";
   const SECTION_TARGETS = {
     hero: ".hero",
     reviews: "#reviews-title",
@@ -5544,10 +5544,7 @@ body {
 
     if (bookButton) {
       event.preventDefault();
-      postToWix({
-        type: "vanara-book",
-        target: BOOKING_URL
-      });
+      window.location.href = BOOKING_URL;
       return;
     }
 

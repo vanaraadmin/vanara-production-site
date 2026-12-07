@@ -4285,7 +4285,7 @@ body {
 <a class="site-header__link" href="/#explore-koh-chang">Koh Chang</a>
 <a class="site-header__link" href="/#reviews">Reviews</a>
 <a class="site-header__link" href="/#location">Location</a>
-<a class="site-header__booking" href="https://beds24.com/booking2.php?propid=332906" rel="noopener noreferrer" target="_blank">
+<a class="site-header__booking" href="/book" rel="noopener noreferrer" target="_blank">
           Book Now
         </a>
 </nav>
@@ -4345,8 +4345,8 @@ body {
 <span class="mobile-menu__label">Location</span>
 </a>
 </nav>
-<a class="mobile-menu__booking" href="https://beds24.com/booking2.php?propid=332906" rel="noopener noreferrer" target="_blank">
-<span>Book Direct</span>
+<a class="mobile-menu__booking" href="/book" rel="noopener noreferrer" target="_blank">
+<span>Book Your Stay</span>
 <svg aria-hidden="true" viewbox="0 0 24 24">
 <path d="M5 12h14M13 6l6 6-6 6"></path>
 </svg>
@@ -4412,10 +4412,10 @@ body {
     <div class="actions">
 
       <a class="cta cta-primary"
-         href="https://beds24.com/booking2.php?propid=332906"
+         href="/book"
          target="_blank"
          rel="noopener">
-        Book Direct
+        Book Your Stay
         <svg aria-hidden="true" viewBox="0 0 24 24">
           <path d="M5 12h14"></path>
           <path d="m13 6 6 6-6 6"></path>
@@ -5657,7 +5657,7 @@ fetch("/components/footer").then(r=>r.text()).then(h=>{document.getElementById("
 (() => {
   "use strict";
 
-  const BOOKING_URL = "https://beds24.com/booking2.php?propid=332906";
+  const BOOKING_URL = "/book";
   const SECTION_TARGETS = {
     hero: ".hero",
     reviews: "#reviews-title",
@@ -5702,10 +5702,7 @@ fetch("/components/footer").then(r=>r.text()).then(h=>{document.getElementById("
 
     if (bookButton) {
       event.preventDefault();
-      postToWix({
-        type: "vanara-book",
-        target: BOOKING_URL
-      });
+      window.location.href = BOOKING_URL;
       return;
     }
 
